@@ -13,7 +13,7 @@
 * [Inventories.yml](https://github.com/ReflexShow/Banking/wiki/Inventories)
 * [Machines.yml](https://github.com/ReflexShow/Banking/wiki/Machines)
 
-[Join Our Discord](https://discord.com/invite/VtHtQhF)
+Join Our [Discord](https://discord.com/invite/VtHtQhF) For More
 
 
 
