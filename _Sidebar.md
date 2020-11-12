@@ -5,11 +5,12 @@
 # Basic
 * [Commands](https://github.com/ReflexShow/Banking/wiki/Commands)
 * [Permissions](https://github.com/ReflexShow/Banking/wiki/Permissions)
+* [Placeholders](https://github.com/ReflexShow/Banking/wiki/Placeholders)
 
 # Configuration
 * [Config.yml](https://github.com/ReflexShow/Banking/wiki/Config)
 * [Database.yml](https://github.com/ReflexShow/Banking/wiki/Database)
-* [Database.yml](https://github.com/ReflexShow/Banking/wiki/Database)
-
+* [Inventories.yml](https://github.com/ReflexShow/Banking/wiki/Inventories)
+* [Machines.yml](https://github.com/ReflexShow/Banking/wiki/Machines)
 
 
