@@ -6,6 +6,7 @@
 * [Commands](https://github.com/ReflexShow/Banking/wiki/Commands)
 * [Permissions](https://github.com/ReflexShow/Banking/wiki/Permissions)
 * [Placeholders](https://github.com/ReflexShow/Banking/wiki/Placeholders)
+* [Resourcepack](https://github.com/ReflexShow/Banking/wiki/Resourcepack)
 
 # Configuration
 * [Config.yml](https://github.com/ReflexShow/Banking/wiki/Config)
