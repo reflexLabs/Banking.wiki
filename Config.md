@@ -1,4 +1,3 @@
-
 ## [Jump down to clean document](https://github.com/ReflexShow/Banking/wiki/Config#clean-configuration-document)
 | Value | Description |
 | ------------- | ------------- |
