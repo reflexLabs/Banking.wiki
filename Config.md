@@ -1,5 +1,5 @@
 
-## [Jump down to clean document]()
+## [Jump down to clean document](https://github.com/ReflexShow/Banking/wiki/Config/#clean-configuration-document)
 | Value | Description |
 | ------------- | ------------- |
 | `version` | `Current version of the plugin (do not modify it)` |
