@@ -2,7 +2,7 @@
 
 Welcome to the Banking wiki and thank you for using it!
 
-**Check out the [official resource thread](https://www.mcmarket.com).**
+**Check out the [official resource thread](https://www.mc-market.org/).**
 
 # Navigation
 ### Welcome
