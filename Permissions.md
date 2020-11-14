@@ -12,26 +12,26 @@ banking.use:
    default: true
 
 banking.gui:
-   description: permission to use /bank to open the bank GUI
+   description: permission to use open default gui by command
    default: false 
 
 banking.open:
-   description: permission to use /bank admin GUI management
+   description: permission to force open gui for player
    default: false
 
 banking.give:
-   description: permission to use /bank admin GUI management
+   description: permission to give money for player
    default: false
 
 banking.take:
-   description: permission to use /bank admin GUI management
+   description: permission to take money from player
    default: false
 
 banking.reset:
-   description: permission to use /bank admin GUI management
+   description: permission to reset player account
    default: false
 
 banking.reload:
-   description: permission to use /bank reload (not includes in banking.* permission)
+   description: permission to reload all files (not includes in banking.* permission)
    default: op
 ```
