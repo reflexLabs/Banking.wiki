@@ -16,7 +16,7 @@
 # Tutorial
 * [Create a new bank inventory](https://github.com/ReflexShow/Banking/wiki/Create-A-New-Bank-Inventory)
 * [Create a new machine](https://github.com/ReflexShow/Banking/wiki/Create-A-New-Machine)
-* [Add new custom machine model](https://github.com/ReflexShow/Banking/wiki/Create-A-New-Custom-Machine-Model)
+* [Create new custom machine model](https://github.com/ReflexShow/Banking/wiki/Create-New-Custom-Machine-Model)
 
 Join Our [Discord](https://discord.com/invite/VtHtQhF) For More
 
