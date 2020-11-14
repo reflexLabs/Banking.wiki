@@ -22,6 +22,7 @@
 
 ***
 
+`inventories.yml`:
 ```
 inventories:
   default:
