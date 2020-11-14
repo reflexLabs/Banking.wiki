@@ -1,5 +1,3 @@
-# Permissions
-
 ```
 banking.*:
    description: unlocks all permissions
