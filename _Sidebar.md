@@ -13,7 +13,7 @@
 * [Inventories.yml](https://github.com/ReflexShow/Banking/wiki/Inventories)
 * [Machines.yml](https://github.com/ReflexShow/Banking/wiki/Machines)
 
-# Tutorial
+# Examples
 * [Create a new bank inventory](https://github.com/ReflexShow/Banking/wiki/Create-A-New-Bank-Inventory)
 * [Create a new machine](https://github.com/ReflexShow/Banking/wiki/Create-A-New-Machine)
 * [Create new custom machine model](https://github.com/ReflexShow/Banking/wiki/Create-New-Custom-Machine-Model)
