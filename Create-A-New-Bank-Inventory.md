@@ -74,22 +74,22 @@ inventories:
               material: YELLOW_STAINED_GLASS_PANE
               slot: 14
               flags: false
-              name: '&6&lWithdraw $10'
-              value: -10.0
+              name: '&6&lWithdraw $100'
+              value: -100.0
 
             withdraw2:
               material: YELLOW_STAINED_GLASS_PANE
               slot: 15
               flags: false
-              name: '&6&lWithdraw $100'
-              value: -100.0
+              name: '&6&lWithdraw $5,000'
+              value: -5000.0
 
             withdraw3:
               material: YELLOW_STAINED_GLASS_PANE
               slot: 16
               flags: false
-              name: '&6&lWithdraw $1,000'
-              value: -1000.0
+              name: '&6&lWithdraw $15,000'
+              value: -15000.0
 
             withdrawcustom:
               material: ORANGE_STAINED_GLASS_PANE
