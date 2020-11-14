@@ -1,5 +1,3 @@
-# Commands page
-
 # **General Commands:**
 * /Bank /Bank GUI - **Opens default bank GUI**
 * /Bank Help - **Shows you this section**
