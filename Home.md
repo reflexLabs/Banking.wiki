@@ -2,6 +2,8 @@
 
 Welcome to the Banking wiki and thank you for using it!
 
+**Check out the [official resource thread](mcmarket.com).**
+
 # Navigation
 ### Welcome
 * [Features](https://github.com/ReflexShow/Banking/wiki/Features)
