@@ -3,8 +3,7 @@
 * [Features](https://github.com/ReflexShow/Banking/wiki/Features)
 
 # Basic
-* [Commands](https://github.com/ReflexShow/Banking/wiki/Commands)
-* [Permissions](https://github.com/ReflexShow/Banking/wiki/Permissions)
+* [Commands and Permissions](https://github.com/ReflexShow/Banking/wiki/Commands-and-Permissions)
 * [Placeholders](https://github.com/ReflexShow/Banking/wiki/Placeholders)
 * [Resourcepack](https://github.com/ReflexShow/Banking/wiki/Resourcepack)
 
