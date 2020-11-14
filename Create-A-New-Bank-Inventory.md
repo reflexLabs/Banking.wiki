@@ -30,71 +30,83 @@ inventories:
         slots: 36
         fillMaterial: CYAN_STAINED_GLASS_PANE
         items:
+
             deposit1:
               material: LIME_STAINED_GLASS_PANE
               slot: 10
               flags: false
               name: '&a&lDeposit $100'
               value: 100.0
+
             deposit2:
               material: LIME_STAINED_GLASS_PANE
               slot: 11
               flags: false
               name: '&a&lDeposit $5,000'
               value: 5000.0
+
             deposit3:
               material: LIME_STAINED_GLASS_PANE
               slot: 12
               flags: false
               name: '&a&lDeposit $15,000'
               value: 15000.0
+
             depositcustom:
               material: GREEN_STAINED_GLASS_PANE
               slot: 20
               flags: false
               name: '&a&lDeposit Custom Amount'
               value: 0.0
+
             depositall:
               material: LIME_STAINED_GLASS_PANE
               slot: 19
               flags: false
               name: '&2&lDeposit All'
               value: 0.0
+
             withdraw1:
               material: YELLOW_STAINED_GLASS_PANE
               slot: 14
               flags: false
               name: '&6&lWithdraw $10'
               value: -10.0
+
             withdraw2:
               material: YELLOW_STAINED_GLASS_PANE
               slot: 15
               flags: false
               name: '&6&lWithdraw $100'
               value: -100.0
+
             withdraw3:
               material: YELLOW_STAINED_GLASS_PANE
               slot: 16
               flags: false
               name: '&6&lWithdraw $1,000'
               value: -1000.0
+
             withdrawcustom:
               material: ORANGE_STAINED_GLASS_PANE
               slot: 24
               flags: false
               name: '&6&lWithdraw Custom Amount'
               value: 0.0
+
             withdrawall:
               material: YELLOW_STAINED_GLASS_PANE
               slot: 25
               flags: false
               name: '&6&lWithdraw All'
               value: 0.0
+
             balance:
               material: Sunflower
               slot: 22
               flags: false
               name: '&2&l${balance}'
+
             back:
               material: IRON_DOOR
               slot: 31
