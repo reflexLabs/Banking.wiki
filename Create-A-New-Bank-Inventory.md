@@ -1,5 +1,5 @@
 ## Main Values
-> **Pro Tip:** **Following the main values and understands them will save you a lot of time.**
+> **ProTip:** **Following the main values and understands them will save you a lot of time.**
 
 * GUI buttons can be named like: `deposit1`, `deposit2`, `withdraw12`, `withdraw24`, and so on.
 
