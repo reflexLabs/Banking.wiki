@@ -1,3 +1,7 @@
+### Banking allows you to modify every single value in inventories and create new types of GUIs as much as you want.
+
+> **Notice: Do not modify the main section values. (such: `management`, `main`, `overview`, `default`)**
+
 ## Clean Inventories Document [Jump down to clean document](https://github.com/ReflexShow/Banking/wiki/Inventories#clean-inventories-document)
 | Value | Description |
 | ------------- | ------------- |
