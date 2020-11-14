@@ -1,1 +1,1 @@
-For any other questions, bug report or suggestions join our **[reflexLabs Community Discord Server](https://discord.gg/VtHtQhF)** server.
+> Join Our [Discord](https://discord.com/invite/VtHtQhF) for questions, bug report and suggestions.
