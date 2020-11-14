@@ -19,6 +19,3 @@ Welcome to the Banking wiki and thank you for using it!
 * [Create a new bank inventory](https://github.com/ReflexShow/Banking/wiki/Create-A-New-Bank-Inventory)
 * [Create a new machine](https://github.com/ReflexShow/Banking/wiki/Create-A-New-Machine)
 * [Create new custom machine model](https://github.com/ReflexShow/Banking/wiki/Create-New-Custom-Machine-Model)
-
-
-> Join Our [Discord](https://discord.com/invite/VtHtQhF) for questions, bug report and suggestions.
