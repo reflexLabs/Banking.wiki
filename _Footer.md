@@ -1,1 +1,1 @@
-> Join Our [Discord](https://discord.com/invite/VtHtQhF) for questions, bug report and suggestions.
+> Join Our [Discord](https://discord.com/invite/VtHtQhF) server for questions, bug reports and suggestions.
