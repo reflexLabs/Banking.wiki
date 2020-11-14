@@ -26,11 +26,15 @@
 inventories:
   default:
     my-custom-menu:
+
         title: '&3&lMy Custom Bank GUI'
+
         slots: 36
+
         fillMaterial: CYAN_STAINED_GLASS_PANE
+
         items:
-            // Your GUI Buttons
+            
             deposit1:
               material: LIME_STAINED_GLASS_PANE
               slot: 10
