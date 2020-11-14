@@ -34,4 +34,8 @@ banking.reset:
 banking.reload:
    description: permission to reload all files (not includes in banking.* permission)
    default: op
+
+banking.save:
+   description: permission to save all files (not includes in banking.* permission)
+   default: op
 ```
