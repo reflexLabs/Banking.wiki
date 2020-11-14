@@ -125,5 +125,4 @@ depositallMessage: '&a&l+${money}'
 balanceMessage: '&2&l${money}'
 firstJoinMoneyMessage: '&aYou received &a&l{money} &abecause you joined for the &a&lfirst
   time!'
-buttonFormat: '{amount}'
 ```
