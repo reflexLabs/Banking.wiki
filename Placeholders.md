@@ -1,5 +1,3 @@
-# Placeholders
-
 ## **Show player's balance**
 
 * **%banking_balance%**
