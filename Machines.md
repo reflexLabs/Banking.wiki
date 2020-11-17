@@ -1,4 +1,4 @@
-### Machines.yml
+## Machines.yml
 Allows you to create an unlimited amount of bank machines by adding
 
 your own new machine section to `machines.yml` following [**this example**](https://github.com/reflexLabs/Banking/wiki/Create-A-New-Machine).
