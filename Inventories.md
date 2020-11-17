@@ -1,5 +1,5 @@
 ## Inventories.yml
-Allows you to create an unlimited amount of bank GUIs by adding
+You can create an unlimited amount of bank GUIs by adding
 
 your own new section to `inventories.yml` following [**this example**](https://github.com/reflexLabs/Banking/wiki/Create-A-New-Bank-Inventory).
 
