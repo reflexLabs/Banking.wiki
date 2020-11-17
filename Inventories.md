@@ -1,4 +1,11 @@
+### Inventories.yml
+Allows you to create an unlimited amount of bank GUIs
+
+by adding your own new section to `inventories.yml` following [**this example**](https://github.com/reflexLabs/Banking/wiki/Create-A-New-Bank-Inventory).
+
+
 > **Notice: Do not modify the main section values. (such: `management`, `main`, `overview`, `default`)**
+
 
 ## Clean Inventories Document [Jump down to clean document](https://github.com/ReflexShow/Banking/wiki/Inventories#clean-inventories-document)
 | Value | Description |
