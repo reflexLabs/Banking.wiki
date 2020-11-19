@@ -62,7 +62,6 @@
 
 ## Clean Configuration Document
 ```
-# Detailed config.yml in : https://github.com/ReflexShow/Banking/wiki/Config
 version: v1.0
 enablePlugin: true
 prefix: '&a&lBANKING »'
