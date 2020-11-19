@@ -119,8 +119,8 @@ inventories:
               flags: false
               name: '&5&lTransfer Money'
               lore:
-                - '&7&lto other account';
-                - '&8(Click again to clear selection)';
+                - '&7&lto other account'
+                - '&8(Click again to clear selection)'
 
             back:
               material: IRON_DOOR
