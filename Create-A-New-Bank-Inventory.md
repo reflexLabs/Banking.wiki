@@ -1,9 +1,6 @@
 ## Main Values
-> **ProTip:** **Following the main values and understands them will save you a lot of time.**
 
-* GUI buttons can be named like: `deposit1`, `deposit2`, `withdraw12`, `withdraw24`, and so on.
-
-* Custom values like: `depositCustom`, `withdrawCustom` or `Transfer`, **recommended to be non duplicated or numered, and they can only be use once, with `value` of `0`.**
+> **NOTICE:** Following the main values and understands them **will save you a lot of time.**
 
 | Value | Description |
 | ------------- | ------------- |
@@ -15,6 +12,14 @@
 | `withdrawall` | Sets button value to withdraw all-action |
 | `withdrawcustom` | Sets button value to withdraw custom amount action |
 | `back` | Sets button value to back menu action |
+
+***
+
+* GUI buttons can be named like: `deposit1`, `deposit2`, `withdraw12`, `withdraw24`, and so on.
+
+* The custom values such: `depositCustom`, `withdrawCustom` or `Transfer`, **cannot be duplicated or numbered, they can only be used once, and the `value` of all of them have to be `0`.**
+
+
 
 ## Example of creating a new bank GUI menu
 
