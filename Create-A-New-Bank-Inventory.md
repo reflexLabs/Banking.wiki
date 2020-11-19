@@ -115,7 +115,7 @@ inventories:
 
             transfer:
               material: Barrier
-              slot: 45
+              slot: 27
               flags: false
               name: '&5&lTransfer Money'
               lore:
