@@ -12,7 +12,7 @@
 | `/Bank Take [money] [player]` | `banking.take` | **Take money from player's account / Self use** |
 | `/Bank Reset [player]` | `banking.reset` | **Reset player's balance account** |
 | `/Bank Transfer/Pay/Send [money] [player]` | `banking.transfer` | **Allows player to transfer money with others** |
-| `CREATION WAND (In Management GUI)` | `banking.create` | **Allows player to transfer money between others** |
-| `DISTRUCTION WAND (In Management GUI)` | `banking.destroy` | **Allows player to transfer money between others** |
-| `INTERACT MACHINE` | `banking.use` | **Allows player to interact machine** |
+| CREATION WAND `(In Management GUI)` | `banking.create` | **Allows player to transfer money between others** |
+| DISTRUCTION WAND `(In Management GUI)` | `banking.destroy` | **Allows player to transfer money between others** |
+| INTERACT MACHINE | `banking.use` | **Allows player to interact machine** |
 
