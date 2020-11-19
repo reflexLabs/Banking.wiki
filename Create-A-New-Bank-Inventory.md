@@ -3,7 +3,7 @@
 
 * GUI buttons can be named like: `deposit1`, `deposit2`, `withdraw12`, `withdraw24`, and so on.
 
-* Custom values like: `depositcustom` or `withdrawcustom`, **cannot be duplicated or numered, they can only be use once, with `value` of `0`.**
+* Custom values like: `depositcustom`, `withdrawcustom` or `transfer`, **recommended to be non duplicated or numered, and they can only be use once, with `value` of `0`.**
 
 | Value | Description |
 | ------------- | ------------- |
