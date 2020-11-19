@@ -62,9 +62,10 @@
 
 ## Clean Configuration Document
 ```
+# Detailed config.yml in : https://github.com/ReflexShow/Banking/wiki/Config
 version: v1.0
 enablePlugin: true
-prefix: '&a&lBANKING » '
+prefix: '&a&lBANKING »'
 enableSound: true
 uiSound: UI_BUTTON_CLICK
 actionSound: ENTITY_PLAYER_LEVELUP
@@ -104,13 +105,15 @@ gaveWandMessage: '&2You received {wand} &2successfully!'
 noSuchAccount: '&c&lNo such account, try again:'
 noLastAccount: '&7&lNo account modified,'
 editModeMessage: '&fYou editing &f&l{player} &fbank account.'
-editModeActionMessage: '&7Action selected: &8&l{action}'
+editModeActionMessage: '&7Action selected: &8&l{action}:'
 writeDownMessage: '&7&lPlease write down player''s nickname:'
 writeDownAmount: '&7&lPlease write down numeric value only:'
+selectionCleared: '&7&lSelection cleared.'
 giveMoneyMessage: '&aYou gave &f&l{player} &2&l${money} &asuccessfully!'
 takeMoneyMessage: '&fcYou took from &f&l{player} &2&l${money} &csuccessfully!'
 resetMoneyMessage: '&6You reset &f&l{player} &6balance successfully!'
 setMoneyMessage: '&6You set &f&l{player} &6balance to &2&l${money} &6successfully!'
+overdraftMessage: '&c&lSorry! &cPlayer can''t have a negative balance. (under $0)'
 frozeAccountMessage: '&3You &6&lfroze &f&l{player} &3bank account successfully!'
 unfrozeAccountMessage: '&3You &a&lunfroze &f&l{player} &3bank account successfully!'
 noMoneyMessage: '&c&lSorry! &cYou don''t have enough money in order to complete this
@@ -118,11 +121,13 @@ noMoneyMessage: '&c&lSorry! &cYou don''t have enough money in order to complete 
 chargeUseMessage: '&c&lSorry! &cYou need to hold &a&l${price} &cin order to use this
   machine.'
 minimumActionFeeMessage: '&c&lSorry! &cMinimum action fee is &6&l${price}&c!'
+selfTransfer: '&c&lSorry! &cYou can''t transfer money to yourself.'
+transferMessage: '&5&l{sender}->{receiver} &6&l${money}'
 withdrawallMessage: '&6&l-${money}'
 withdrawMessage: '&6&l-${money}'
 depositMessage: '&a&l+${money}'
 depositallMessage: '&a&l+${money}'
 balanceMessage: '&2&l${money}'
-firstJoinMoneyMessage: '&aYou received &a&l{money} &abecause you joined for the &a&lfirst
+firstJoinMoneyMessage: '&aYou received &a&l${money}&a, you joined for the &a&lfirst
   time!'
 ```
