@@ -7,14 +7,14 @@
 
 | Value | Description |
 | ------------- | ------------- |
-| `transfer` | set button value to transfer custom amount action |
-| `deposit` | set button value to deposit action |
-| `depositall` | set button value to deposit all-action |
-| `depositcustom` | set button value to deposit custom amount action |
-| `withdraw` | set button value to withdraw action |
-| `withdrawall` | set button value to withdraw all-action |
-| `withdrawcustom` | set button value to withdraw custom amount action |
-| `back` | set button value to back menu action |
+| `transfer` | Sets button value to transfer custom amount action |
+| `deposit` | Sets button value to deposit action |
+| `depositall` | Sets button value to deposit all-action |
+| `depositcustom` | Sets button value to deposit custom amount action |
+| `withdraw` | Sets button value to withdraw action |
+| `withdrawall` | Sets button value to withdraw all-action |
+| `withdrawcustom` | Sets button value to withdraw custom amount action |
+| `back` | Sets button value to back menu action |
 
 ## Example of creating a new bank GUI menu
 
