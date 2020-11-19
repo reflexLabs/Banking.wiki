@@ -2,7 +2,7 @@
 
 | Command | Permission | Description |
 | ------------- | ------------- | ------------- |
-| `` | `banking.*` | **Unlocks all permissions below** |
+|  | `banking.*` | **Unlocks all permissions below** |
 | `/Bank` `/Bank GUI` | `banking.gui` | **Opens up the default bank GUI** |
 | `/Bank Admin` | `banking.admin` | **Opens up the management bank GUI** |
 | `/Bank Open [player]` | `banking.open` | **Open default bank GUI to player** |
