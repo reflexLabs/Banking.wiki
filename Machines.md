@@ -11,7 +11,7 @@ your own new machine section to `machines.yml` following [**this example**](http
 | `inventoryType` | Machine's inventory type (According [inventories](https://github.com/ReflexShow/Banking/wiki/Inventories)) |
 | `chargeUse` | Machine's charge per use |
 | `material` | Machine's material |
-| `customID` | Machine's material |
+| `customID` | Machine's Custom Model Data |
 | `hologramEnabled` | Toggle between enable/disable machine's hologram display |
 | `hologramText` | Defines machine's hologram text |
 
