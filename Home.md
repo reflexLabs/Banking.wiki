@@ -19,3 +19,5 @@ Welcome to the Banking wiki and thank you for using it!
 * Learn how to [create a new bank inventory](https://github.com/ReflexShow/Banking/wiki/Create-A-New-Bank-Inventory)
 * Learn how to [create a new machine](https://github.com/ReflexShow/Banking/wiki/Create-A-New-Machine)
 * Learn how to [create new custom machine model](https://github.com/ReflexShow/Banking/wiki/Create-New-Custom-Machine-Model)
+
+### We are looking forward to improving the plugin's performance and add more features soon,
