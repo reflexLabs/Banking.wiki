@@ -7,6 +7,7 @@
 
 | Value | Description |
 | ------------- | ------------- |
+| `transfer` | set button value to transfer custom amount action |
 | `deposit` | set button value to deposit action |
 | `depositall` | set button value to deposit all-action |
 | `depositcustom` | set button value to deposit custom amount action |
@@ -111,6 +112,15 @@ inventories:
               slot: 22
               flags: false
               name: '&2&l${balance}'
+
+            transfer:
+              material: Barrier
+              slot: 45
+              flags: false
+              name: '&5&lTransfer Money'
+              lore:
+                - '&7&lto other account';
+                - '&8(Click again to clear selection)';
 
             back:
               material: IRON_DOOR
