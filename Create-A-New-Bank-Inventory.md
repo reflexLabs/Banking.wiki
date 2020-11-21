@@ -1,6 +1,6 @@
-## Main Values
+## Buttons Values
 
-> **NOTICE:** Following the main values and understands them **will save you a lot of time.**
+> **NOTICE:** Following the buttons values and understands them **will save you a lot of time.**
 
 | Value | Description |
 | ------------- | ------------- |
