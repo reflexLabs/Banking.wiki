@@ -22,9 +22,16 @@ your own new section to `inventories.yml` following [**this example**](https://g
 | `fillMaterial` | Whatever material you like to fill the empty slots in the invntory |
 | `items` | Inventory's GUI items section (do not change the name `items`, you can only add to the section custom items to the GUI inventory following [this example](https://github.com/reflexLabs/Banking/wiki/Create-A-New-Bank-Inventory)) |
 
-| `customID` | Inventory's GUI title |
-| `title` | Inventory's GUI title |
-| `title` | Inventory's GUI title |
+| Value | Description |
+| ------------- | ------------- |
+| `material` | Item's display material |
+| `customID` | Item's display material custom model ID |
+| `slot` | Item's slot position (0-53) |
+| `flags` | Item's flags such enchantments list or attacking lore |
+| `name` | Item's display title |
+| `lore` | Item's lore |
+| `value` | Item's value, describe button's value to action with player's account, values like **-1** and below will withdraw money, values like +1 and above will deposit into the bank account according to player's vault balance, |
+
 
 ## Clean Inventories Document
 ```
