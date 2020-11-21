@@ -38,7 +38,7 @@ for **in depth explanation about how to set buttons in your GUI** please follow 
 
 
 ## Clean Inventories Document
-### A default `inventories.yml` file.
+A default `inventories.yml` file.
 ```
 inventories:
   management:
