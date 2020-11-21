@@ -1,12 +1,16 @@
 ## Inventories.yml
-You can create an unlimited amount of bank GUIs by adding
+You can create an unlimited amount of bank GUIs by adding your own 
 
-your own new section to `inventories.yml` following [**this example**](https://github.com/reflexLabs/Banking/wiki/Create-A-New-Bank-Inventory).
+new section to `inventories.yml` following [**this example**](https://github.com/reflexLabs/Banking/wiki/Create-A-New-Bank-Inventory).
+
+> **Notice: This page contains information about `inventories.yml` file and his main values and sections,
+> For in depth explanation about how to set buttons in your GUI please follow [**this example**](https://github.com/reflexLabs/Banking/wiki/Create-A-New-Bank-Inventory).**
 
 ## Clean Inventories Document [Jump down to clean document](https://github.com/ReflexShow/Banking/wiki/Inventories#clean-inventories-document)
 
 > **Notice: Please avoid changing any of those main values in the section (or in their sub-values):**
 
+### Main Values
 | Main Value | Description |
 | ------------- | ------------- |
 | `inventories` | Main `inventories.yml` section |
@@ -15,6 +19,7 @@ your own new section to `inventories.yml` following [**this example**](https://g
 | `overview` | Overviewing account GUI |
 | `default` | Main default GUIs section |
 
+### Inventory's Section
 | Value | Description |
 | ------------- | ------------- |
 | `title` | Inventory's GUI title |
@@ -22,6 +27,7 @@ your own new section to `inventories.yml` following [**this example**](https://g
 | `fillMaterial` | Whatever material you like to fill the empty slots in the invntory |
 | `items` | Inventory's GUI items section (do not change the name `items`, you can only add to the section custom items to the GUI inventory following [this example](https://github.com/reflexLabs/Banking/wiki/Create-A-New-Bank-Inventory)) |
 
+### Item's Section
 | Value | Description |
 | ------------- | ------------- |
 | `material` | Item's display material |
