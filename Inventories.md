@@ -3,22 +3,30 @@ You can create an unlimited amount of bank GUIs by adding
 
 your own new section to `inventories.yml` following [**this example**](https://github.com/reflexLabs/Banking/wiki/Create-A-New-Bank-Inventory).
 
-> **Notice: Do not modify the main section values. (such: `management`, `main`, `overview`, `default`)**
-
-
 ## Clean Inventories Document [Jump down to clean document](https://github.com/ReflexShow/Banking/wiki/Inventories#clean-inventories-document)
+
+> **Notice: Please avoid changing any of those main values in the section (or in their sub-values):**
+
+| Main Value | Description |
+| ------------- | ------------- |
+| `inventories` | Main `inventories.yml` section |
+| `management` | Management GUIs |
+| `main` | Main management GUI |
+| `overview` | Overviewing account GUI |
+| `default` | Main default GUIs section |
+
 | Value | Description |
 | ------------- | ------------- |
-| `UUID` | Machine's Unique ID |
-| `inventoryType` | Machine's inventory type (According [inventories](https://github.com/ReflexShow/Banking/wiki/Inventories)) |
-| `chargeUse` | Machine's charge per use |
-| `material` | Machine's material |
-| `customID` | Machine's material |
-| `hologramEnabled` | Toggle between enable/disable machine's hologram display |
-| `hologramText` | Defines machine's hologram text |
+| `title` | Inventory's GUI title |
+| `slots` | Inventory's GUI slots |
+| `fillMaterial` | Whatever material you like to fill the empty slots in the invntory |
+| `items` | Inventory's GUI items section (do not change the name `items`, you can only add to the section custom items to the GUI inventory following [this example](https://github.com/reflexLabs/Banking/wiki/Create-A-New-Bank-Inventory)) |
+
+| `customID` | Inventory's GUI title |
+| `title` | Inventory's GUI title |
+| `title` | Inventory's GUI title |
 
 ## Clean Inventories Document
-
 ```
 inventories:
   management:
