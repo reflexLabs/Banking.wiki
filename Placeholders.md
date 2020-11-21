@@ -1,5 +1,5 @@
 
-> **Couldn't find a specific placeholder? You can suggest it in our [Discord Server](https://discord.com/invite/VtHtQhF)! **
+> **Couldn't find a specific placeholder? You can suggest it in our [Discord Server](https://discord.com/invite/VtHtQhF)!**
 
 ### Global Placeholders
 | Placeholder | Description |
