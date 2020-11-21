@@ -23,7 +23,7 @@ for **in depth explanation about how to set buttons in your GUI** please follow 
 | `title` | Inventory's GUI title |
 | `slots` | Inventory's GUI slots |
 | `fillMaterial` | Whatever material you like to fill the empty slots in the invntory |
-| `items` | Inventory's GUI items section (do not change the name `items`, you can only add to the section custom items to the GUI inventory following [this example](https://github.com/reflexLabs/Banking/wiki/Create-A-New-Bank-Inventory)) |
+| `items` | Inventory's GUI items section |
 
 ### Item's Section
 | Value | Description |
