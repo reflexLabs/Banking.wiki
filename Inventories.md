@@ -12,9 +12,9 @@ for **in depth explanation about how to set buttons in your GUI** please follow 
 | Main Value | Description |
 | ------------- | ------------- |
 | `inventories` | Main `inventories.yml` section |
-| `management` | Management GUIs |
-| `main` | Main management GUI |
-| `overview` | Overviewing account GUI |
+| `management` | Management GUIs section |
+| `main` | Main management GUI section |
+| `overview` | Overviewing account GUI section |
 | `default` | Main default GUIs section |
 
 ### Inventory's Section
