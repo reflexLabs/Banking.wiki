@@ -34,10 +34,11 @@ for **in depth explanation about how to set buttons in your GUI** please follow 
 | `flags` | Item's flags such enchantments list or attacking lore |
 | `name` | Item's display title |
 | `lore` | Item's lore |
-| `value` | Item's value, describe button's value to action with player's account, values like **-1** and below will withdraw money, values like +1 and above will deposit into the bank account according to player's vault balance, |
+| `value` | Item's value, describe button's value to action with player's account, values like **-1** and below will withdraw money, values like +1 and above will deposit into the bank account according to player's vault balance, for more please follow [this example](https://github.com/reflexLabs/Banking/wiki/Create-A-New-Bank-Inventory#buttons-values) |
 
 
 ## Clean Inventories Document
+### A default `inventories.yml` file.
 ```
 inventories:
   management:
