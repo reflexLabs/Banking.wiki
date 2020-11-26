@@ -21,4 +21,5 @@
 | `banking.create` | **Allows player to use creation wand** |
 | `banking.destroy` | **Allows player to use destruction wand** |
 | `banking.use` | **Allows player to interact machine** |
+| `banking.bypass.fee` | **Allows player to interact charge use machine for free** |
 
