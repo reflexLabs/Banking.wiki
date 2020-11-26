@@ -11,6 +11,7 @@
 | `firstJoinMoneySound` | First join sound from [Sound](https://helpch.at/docs/1.14/org/bukkit/Sound.html) or by sound name from resourcepack |
 | `minimumActionFee` | Minimum action fee per action such deposit/withdraw |
 | `closeGuiAfterAction` | Toggle between enable/disable closing inventory after transaction completed |
+| `closeGuiAfterActionAll` | Toggle between enable/disable closing inventory after "all" transaction completed (like withdraw all) |
 | `showInfoAboutPlugin` | Toggle between enable/disable showing information about the resource ingame ♥ |
 | `firstJoinMoney` | Defines first join rewards for players |
 | `enableOverdraft` | Allow to players have negative value in their account |
@@ -73,6 +74,7 @@ completeSound: complete
 firstJoinMoneySound: ENTITY_PLAYER_LEVELUP
 minimumActionFee: 10.0
 closeGuiAfterAction: true
+closeGuiAfterActionAll: true
 showInfoAboutPlugin: true
 firstJoinMoney: 2500.0
 enableOverdraft: false
