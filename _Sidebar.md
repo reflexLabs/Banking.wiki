@@ -19,7 +19,7 @@
 * [Create a new machine](https://github.com/reflexLabs/Banking/wiki/Create-A-New-Machine)
 * [Create new custom machine model](https://github.com/reflexLabs/Banking/wiki/Create-New-Custom-Machine-Model)
 
-Join Our [Discord](https://discord.com/invite/VtHtQhF) For More
+Join Our [Discord](https://discord.gg/es9hWUCPKN) For More
 
 
 
