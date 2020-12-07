@@ -17,7 +17,7 @@
 
 * GUI buttons can be named like: `deposit1`, `deposit2`, `withdraw12`, `withdraw24`, and so on.
 
-* The custom values such: `depositCustom`, `withdrawCustom` or `Transfer`, **cannot be duplicated or numbered, they can only be used once, and the `value` of all of them have to be `0`.**
+* The custom values such: `depositCustom`, `withdrawCustom` or `Transfer`, **can be numbered, with full action keyword (deposit/withdrawall/transfer/depositcustom etc..) and the `value` of all of them needs to be `0`.**
 
 
 
