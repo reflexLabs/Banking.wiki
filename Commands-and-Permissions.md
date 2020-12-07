@@ -12,7 +12,7 @@
 | `/Bank Take [money] [player]` | `banking.take` | **Take money from player's account / Self use** |
 | `/Bank Reset [player]` | `banking.reset` | **Reset player's balance account** |
 | `/Bank Transfer/Pay/Send [money] [player]` | `banking.transfer` | **Allows player to transfer money with others** |
-| `/Bank Resourcepack/RP [player]` | `banking.resourcepack` | **Allows player to get resourcepack link** |
+| `/Bank Resourcepack/RP [player]` | `banking.resourcepack` | **Allows player send resourcepack link to any player** |
 | `/Bank ClearSelection/CS` | `banking.clearselection` | **Allows player to clear his selected action. (mainly to prevent unknown bugs)** |
 
 # Interact & Misc
